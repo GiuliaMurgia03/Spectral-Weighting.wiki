@@ -1,4 +1,4 @@
-# Command Line Options:
+Command Line Options:
 *  SpectralWeighting -splat input.fits output.fits [bchan echan]
 *  SpectralWeighting [-smooth sigma] -weighted_splat input.fits output.fits size [bchan echan]
 *  SpectralWeighting -gaussian_smooth sigma input.fits output.fits
