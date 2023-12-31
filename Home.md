@@ -1,6 +1,6 @@
 # Spectral Weighting 
 
-<p align="center"
+<p align="center">
 <img width="500" alt="SpectralWeightingLogoWhite" src="https://github.com/GiuliaMurgia03/Spectral-Weighting/assets/95526839/a58a54b1-61d4-4bd4-a722-031acba54724">
 </p>
 
