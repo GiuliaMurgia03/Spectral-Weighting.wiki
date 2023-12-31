@@ -6,8 +6,8 @@ The weighted_merge works as follow:
 2. Open input fits files, and create an output fits file;
 3. For each input spectral cube compute the local weights spectral cube;
 4. Loop over all spectral channels c:
-1. -   Read the local weights image
-1. -   Compute the weighted average of the different image
-1. -   Write the merge image into the corresponding channel of the output spectral cube
+-   Read the local weights image
+-   Compute the weighted average of the different image
+-   Write the merge image into the corresponding channel of the output spectral cube
 5. Close input and output fits files;
     
