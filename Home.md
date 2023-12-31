@@ -20,4 +20,6 @@ The weighted_merge works as follow:
 
 The user interacts with the code either with a command line or using a script (the ”pipeline”) where it is possible to set the parameters for the different functions and call the methods in a logical sequence.
 
+
+
     
