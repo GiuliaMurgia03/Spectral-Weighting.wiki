@@ -5,7 +5,7 @@ The simulation mode is used to test the reliability of the merging algorithm. Th
 
 The spectral merging accepts as input a list of FITS cubes, each representing observations of the same sky region taken at different times. It provides as output a single cube representing the weighted average of the input cubes.
 
-The weighted merge works as follows: 
+The weighted merge method works as follows: 
 
 1. Load the spectral cube fits files list;
 2. Open input fits files, and create an output fits file;
