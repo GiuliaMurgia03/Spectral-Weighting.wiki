@@ -1,4 +1,6 @@
-Command Line Options:
+The user interacts with the code either with a command line or using a script (the ”pipeline”) where it is possible to set the parameters for the different functions and call the methods in a logical sequence. 
+
+The command line options are:
 *  SpectralWeighting -splat input.fits output.fits [bchan echan]
 *  SpectralWeighting [-smooth sigma] -weighted_splat input.fits output.fits size [bchan echan]
 *  SpectralWeighting -gaussian_smooth sigma input.fits output.fits
