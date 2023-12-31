@@ -20,6 +20,6 @@ The weighted_merge works as follow:
 
 The user interacts with the code either with a command line or using a script (the ”pipeline”) where it is possible to set the parameters for the different functions and call the methods in a logical sequence. 
 
-Here you can find the [command line options](https://github.com/GiuliaMurgia03/Spectral-Weighting/wiki/Command-Line-Options)
+Here you can find [command line options](https://github.com/GiuliaMurgia03/Spectral-Weighting/wiki/Command-Line-Options)
 
     
