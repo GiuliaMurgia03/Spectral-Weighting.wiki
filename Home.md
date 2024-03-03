@@ -1,7 +1,7 @@
 # Spectral Weighting 
 
 <p align="center">
-<img width="600" alt="FinalLogoSpectralWeighting" src="https://github.com/GiuliaMurgia03/Spectral-Weighting/assets/95526839/309a77ab-b15b-4c20-b93c-a5d05e28a9e3">
+![FinalLogoSpectralWeighting](https://github.com/GiuliaMurgia03/Spectral-Weighting/assets/95526839/1d4fcbbf-b2b5-4487-9611-3286806b9487)
 
 </p>
 
